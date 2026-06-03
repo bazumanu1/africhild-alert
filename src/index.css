@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme {
+  --color-savannah-gold: #D4A017;
+  --color-acacia-green: #6B8E23;
+  --color-earth-brown: #8B5A2B;
+  --color-sunset-orange: #E67E22;
+  --color-safety-blue: #1F4E79;
+  --color-ivory-white: #FAF9F6;
+  
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "Fira Code", monospace;
+}
+
+@layer base {
+  body {
+    @apply bg-slate-950 text-slate-100 font-sans antialiased selection:bg-savannah-gold selection:text-slate-950;
+  }
+}
+
+/* Pulse keyframes for custom interactive map elements */
+@keyframes pulse-signal {
+  0% {
+    transform: scale(0.95);
+    opacity: 0.8;
+  }
+  50% {
+    transform: scale(1.1);
+    opacity: 0.4;
+  }
+  100% {
+    transform: scale(1.3);
+    opacity: 0;
+  }
+}
+
+.animate-pulse-signal {
+  animation: pulse-signal 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* Custom PWA installation banner gradient pulse */
+.pwa-gradient {
+  background: linear-gradient(135deg, #1f4e79 0%, #8b5a2b 100%);
+}
+

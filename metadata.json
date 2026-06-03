@@ -1,0 +1,6 @@
+{
+  "name": "AfriChild Alert",
+  "description": "AI-Powered Missing Child Response & Recovery Platform designed for Kenya and Africa, helping families, communities, and authorities coordinate child recovery.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
